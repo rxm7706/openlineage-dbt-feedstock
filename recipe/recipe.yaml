@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: openlineage-dbt
-  version: "1.54.0"
+  version: "1.56.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/OpenLineage/OpenLineage/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 6a619be5a094f126de1da83419020cb757029c669d9384bac407018d4e3f7101
+  sha256: ea096eee2e99e51410dcc034032b0c380a54392cb69aa84589d9d76516c84807
 
 build:
   number: 0
@@ -33,6 +33,7 @@ requirements:
     - tqdm >=4.62.0
     - openlineage-integration-common ==${{ version }}
     - dbt-core >=1.0.0
+
 tests:
   - python:
       imports:
